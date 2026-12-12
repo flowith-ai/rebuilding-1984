@@ -1,0 +1,242 @@
+[
+  {
+    "start": 0,
+    "end": 105,
+    "title": "Inside the tunnel",
+    "topic": "Camera",
+    "caption": [
+      "A moving camera reveals",
+      "the bridge geometry."
+    ]
+  },
+  {
+    "start": 105,
+    "end": 183,
+    "title": "In lockstep",
+    "topic": "Walk cycle",
+    "caption": [
+      "The lead marcher shifts his",
+      "weight every 14 frames."
+    ]
+  },
+  {
+    "start": 183,
+    "end": 196,
+    "title": "The runner",
+    "topic": "Point cloud",
+    "caption": [
+      "Film texture and depth.",
+      ""
+    ]
+  },
+  {
+    "start": 196,
+    "end": 274,
+    "title": "Passing faces",
+    "topic": "Portraits",
+    "caption": [
+      "Film textures follow two",
+      "tracked 3D faces."
+    ]
+  },
+  {
+    "start": 274,
+    "end": 295,
+    "title": "The pursuit",
+    "topic": "Animation",
+    "caption": [
+      "Four staggered strides.",
+      ""
+    ]
+  },
+  {
+    "start": 295,
+    "end": 415,
+    "title": "Heel to toe",
+    "topic": "Foot contact",
+    "caption": [
+      "As the heel lifts, the toes",
+      "stay on the steel grating."
+    ]
+  },
+  {
+    "start": 415,
+    "end": 428,
+    "title": "The runner",
+    "topic": "Point cloud",
+    "caption": [
+      "Film texture and depth.",
+      ""
+    ]
+  },
+  {
+    "start": 428,
+    "end": 521,
+    "title": "On the screen",
+    "topic": "Projection",
+    "caption": [
+      "A second camera feeds the",
+      "screen above the crowd."
+    ]
+  },
+  {
+    "start": 521,
+    "end": 576,
+    "title": "The sprint",
+    "topic": "Point cloud",
+    "caption": [
+      "Each point takes its color",
+      "from the original film."
+    ]
+  },
+  {
+    "start": 576,
+    "end": 653,
+    "title": "The front row",
+    "topic": "Depth mesh",
+    "caption": [
+      "Each frame supplies color",
+      "and estimated depth."
+    ]
+  },
+  {
+    "start": 653,
+    "end": 765,
+    "title": "The audience",
+    "topic": "Staging",
+    "caption": [
+      "Depth samples follow",
+      "the seated crowd."
+    ]
+  },
+  {
+    "start": 765,
+    "end": 837,
+    "title": "Down the aisle",
+    "topic": "Compositing",
+    "caption": [
+      "Each step combines",
+      "depth and film color."
+    ]
+  },
+  {
+    "start": 837,
+    "end": 862,
+    "title": "The pursuit",
+    "topic": "Animation",
+    "caption": [
+      "Four staggered strides.",
+      ""
+    ]
+  },
+  {
+    "start": 862,
+    "end": 943,
+    "title": "The broadcast",
+    "topic": "Surface normals",
+    "caption": [
+      "Color shows which way",
+      "each surface faces."
+    ]
+  },
+  {
+    "start": 943,
+    "end": 959,
+    "title": "The turn",
+    "topic": "Depth",
+    "caption": [
+      "Depth sets each point in 3D.",
+      ""
+    ]
+  },
+  {
+    "start": 959,
+    "end": 972,
+    "title": "The pursuit",
+    "topic": "Animation",
+    "caption": [
+      "Four staggered strides.",
+      ""
+    ]
+  },
+  {
+    "start": 972,
+    "end": 1011,
+    "title": "The turn",
+    "topic": "Depth",
+    "caption": [
+      "Depth sets each point in 3D.",
+      ""
+    ]
+  },
+  {
+    "start": 1011,
+    "end": 1058,
+    "title": "The voice",
+    "topic": "Facial animation",
+    "caption": [
+      "The jaw moves in time",
+      "with the speech."
+    ]
+  },
+  {
+    "start": 1058,
+    "end": 1112,
+    "title": "Follow-through",
+    "topic": "Point cloud",
+    "caption": [
+      "A fresh point cloud tracks",
+      "each frame of the turn."
+    ]
+  },
+  {
+    "start": 1112,
+    "end": 1142,
+    "title": "In flight",
+    "topic": "Motion blur",
+    "caption": [
+      "A rigid path controls",
+      "spin and translation."
+    ]
+  },
+  {
+    "start": 1142,
+    "end": 1205,
+    "title": "The impact",
+    "topic": "Lighting",
+    "caption": [
+      "Light spills from the screen",
+      "into the hall."
+    ]
+  },
+  {
+    "start": 1205,
+    "end": 1320,
+    "title": "After the flash",
+    "topic": "Facial animation",
+    "caption": [
+      "Separate controls lift the chin",
+      "and open the mouth."
+    ]
+  },
+  {
+    "start": 1320,
+    "end": 1423,
+    "title": "Moving type",
+    "topic": "Compositing",
+    "caption": [
+      "A mask reveals the text as",
+      "it rises over the crowd."
+    ]
+  },
+  {
+    "start": 1423,
+    "end": 1527,
+    "title": "Six colors",
+    "topic": "Vector paths",
+    "caption": [
+      "Two curves trace the apple",
+      "and its leaf."
+    ]
+  }
+]

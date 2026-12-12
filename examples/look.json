@@ -1,0 +1,10 @@
+{
+  "wire": "#70B0D6",
+  "overlay_wire": "#3685A6",
+  "key_light": [0.82, 0.34, 0.55],
+  "runner_orbit": 1.0,
+  "audience_parallax": 1.0,
+  "accent": "#A0E1ED",
+  "paper": "#0B0F14",
+  "credit": "@dereknee"
+}

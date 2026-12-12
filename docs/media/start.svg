@@ -1,0 +1,6 @@
+<svg width="166" height="48" viewBox="0 0 166 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Run locally">
+  <rect x=".5" y=".5" width="165" height="47" rx="11" stroke="#d1d8df" fill="#f2f5f7"/>
+  <path d="M20 18l6 6-6 6m10 0h8" fill="none" stroke="#222933" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="49" y="29.8" fill="#202730" font-family="Helvetica Neue,Arial,sans-serif" font-weight="600" font-size="15.5" letter-spacing="-.2">Run locally</text>
+  <g fill="none" stroke="#202730" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M144 18v12m-5-5 5 5 5-5"/></g>
+</svg>
